@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-compact: 23.125rem;
+  --breakpoint-desktop: 75rem;
+  --font-gilroy-regular: "Gilroy-Regular", Arial, Helvetica, sans-serif;
+  --font-gilroy-medium: "Gilroy-Medium", Arial, Helvetica, sans-serif;
+  --font-gilroy-semibold: "Gilroy-SemiBold", Arial, Helvetica, sans-serif;
+  --font-gilroy-bold: "Gilroy-Bold", Arial, Helvetica, sans-serif;
+  --font-gilroy-regular-italic: "Gilroy-RegularItalic", Arial, Helvetica, sans-serif;
+  --font-tt-norms-pro-bold: "TT-Norms-Pro-Bold", Arial, Helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: "TT-Norms-Pro-Bold";
+  src: url("/fonts/TT-Norms-Pro-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gilroy-Regular";
+  src: url("/fonts/Gilroy-Regular.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gilroy-Medium";
+  src: url("/fonts/Gilroy-Medium.woff") format("woff");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gilroy-SemiBold";
+  src: url("/fonts/Gilroy-SemiBold.woff") format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gilroy-Bold";
+  src: url("/fonts/Gilroy-Bold.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gilroy-RegularItalic";
+  src: url("/fonts/Gilroy-RegularItalic.woff") format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    @apply font-gilroy-medium;
+    color: #0b0d10;
+    background: #fff;
+    font-synthesis: none;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-width: 320px;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
