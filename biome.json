@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.11/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -28,7 +28,7 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "correctness": {
         "useJsxKeyInIterable": "error",
         "noUndeclaredDependencies": "off",
@@ -67,7 +67,10 @@
         "useCollapsedElseIf": "error",
         "useArrayLiterals": "error",
         "useDefaultSwitchClause": "error",
-        "useConsistentArrowReturn": "error"
+        "useConsistentArrowReturn": "error",
+        "noTernary": "off",
+        "noIncrementDecrement": "error",
+        "noContinue": "error"
       },
       "suspicious": {
         "noDoubleEquals": "error",
@@ -89,7 +92,9 @@
         "noIrregularWhitespace": "error",
         "noUselessEscapeInString": "error",
         "noImportCycles": "error",
-        "noUnusedExpressions": "error"
+        "noUnusedExpressions": "error",
+        "noProto": "error",
+        "noShadow": "error"
       },
       "complexity": {
         "noForEach": "off",
@@ -121,19 +126,13 @@
         }
       },
       "a11y": {
+        "noAmbiguousAnchorText": "off",
         "useKeyWithClickEvents": "off",
         "noLabelWithoutControl": "off",
         "noSvgWithoutTitle": "off"
       },
       "security": {
         "noDangerouslySetInnerHtml": "warn"
-      },
-      "nursery": {
-        "noProto": "error",
-        "noTernary": "off",
-        "noShadow": "error",
-        "noIncrementDecrement": "error",
-        "noContinue": "error"
       }
     }
   },
