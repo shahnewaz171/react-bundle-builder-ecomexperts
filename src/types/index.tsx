@@ -26,7 +26,7 @@ export type Product = {
   save?: string;
   quantity?: number;
   selectedVariant?: string;
-  variants?: { id: string; label: string; quantity: number }[];
+  variants?: { id: string; label: string; quantity: number; image?: string }[];
   disabled?: boolean;
   unitPrice?: number;
   oldUnitPrice?: number | null;

@@ -49,12 +49,12 @@ const ReviewPanel = () => {
       <p className="col-span-full px-3.75 text-xs font-medium leading-none tracking-[1.6px] text-[#484848] uppercase desktop:px-3.75 md:max-desktop:hidden max-md:text-[10px]">
         Review
       </p>
-      <div className="flex min-w-0 flex-col gap-2.5 px-5 pt-3.75 md:max-desktop:w-full desktop:gap-2.5 desktop:px-5 desktop:pt-3.75 max-md:gap-2.5 max-md:px-5 max-md:pt-3.75">
+      <div className="flex min-w-0 flex-col gap-2.5 px-5 md:max-desktop:w-full desktop:gap-2.5 desktop:px-5 desktop:pt-5 max-md:gap-2.5 max-md:px-5 max-md:pt-3.75">
         <header>
           <h2 className="font-gilroy-semibold text-[28px] leading-none tracking-[0.6px] text-[#1f1f1f] desktop:text-[22px] max-md:text-[22px]">
             Your security system
           </h2>
-          <p className="mt-1.25 text-base leading-[1.3] tracking-[0.3px] text-[rgba(31,31,31,0.75)] desktop:text-sm max-md:text-xs max-md:tracking-[0.6px]">
+          <p className="mt-1.25 text-[16px] leading-[1.3] tracking-[0.3px] text-[rgba(31,31,31,0.75)] desktop:text-sm max-md:text-xs max-md:tracking-[0.6px]">
             Review your personalized protection system designed to keep what matters most safe.
           </p>
         </header>

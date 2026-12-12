@@ -13,7 +13,7 @@ const StepContent = ({ number, nextLabel }: StepContentProps) => {
   return (
     <div className="mt-1.25 flex flex-col items-center gap-3.75 px-3.75 py-5 max-md:flex max-md:flex-col max-md:border-b">
       {number === 1 ? (
-        <div className="grid w-full grid-cols-1 gap-3.75 md:grid-cols-3 desktop:grid-cols-2">
+        <div className="grid w-full grid-cols-1 gap-3.75 md:grid-cols-3 lg:grid-cols-4 desktop:grid-cols-2">
           {cameras.map((camera, cameraIndex) => (
             <ProductCard
               key={camera.name}
@@ -28,7 +28,7 @@ const StepContent = ({ number, nextLabel }: StepContentProps) => {
           className="w-full rounded-[7px] border border-[#f2c66d] bg-[#fff8e6] px-4 py-3 text-center"
           role="note"
         >
-          <p className="font-gilroy-medium text-xs leading-5 text-[#775600]">
+          <p className="font-gilroy-medium text-sm leading-5 text-[#775600] max-md:text-xs">
             You cannot add items at this step. The prefilled items are listed in the “Your Security
             System” review panel.
           </p>
