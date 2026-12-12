@@ -37,7 +37,7 @@ const SummaryFooter = () => {
   const handleSave = () => saveBundleConfiguration(cameras, sensors, accessory, expandedStep);
 
   return (
-    <aside className="flex flex-col gap-2 desktop:grid desktop:grid-cols-[92px_1fr] desktop:items-center desktop:gap-x-4 desktop:gap-y-1 desktop:px-5 md:max-desktop:min-w-0 max-md:grid max-md:grid-cols-[78px_1fr] max-md:items-center max-md:gap-x-4 max-md:gap-y-1 max-md:px-5">
+    <aside className="flex flex-col gap-2 desktop:grid desktop:grid-cols-[92px_1fr] desktop:items-center desktop:gap-x-4 desktop:gap-y-1 desktop:px-5 desktop:pt-2 md:max-desktop:min-w-0 max-md:grid max-md:grid-cols-[78px_1fr] max-md:items-center max-md:gap-x-4 max-md:gap-y-1 max-md:px-5 max-md:pt-2">
       <div className="grid grid-cols-[131px_minmax(0,1fr)] items-center gap-6.25 md:max-desktop:grid-cols-[72px_minmax(0,1fr)] md:max-desktop:gap-3 desktop:col-start-1 desktop:row-start-1 desktop:block max-md:col-start-1 max-md:row-start-1 max-md:block">
         <Image
           className="h-32.75 w-32.75 object-contain md:max-desktop:h-18 md:max-desktop:w-18 desktop:h-19.5 desktop:w-19.5 max-md:h-19.5 max-md:w-19.5"
@@ -55,12 +55,12 @@ const SummaryFooter = () => {
       </div>
 
       {/* Total */}
-      <div className="flex items-center justify-between gap-4 md:max-desktop:flex-wrap md:max-desktop:justify-end desktop:col-start-2 desktop:row-start-1 desktop:flex-col desktop:items-end desktop:gap-2 max-md:col-start-2 max-md:row-start-1 max-md:flex-col max-md:items-end max-md:gap-2">
+      <div className="flex items-center justify-between gap-4 md:max-desktop:flex-wrap md:max-desktop:justify-end desktop:col-start-2 desktop:row-start-1 desktop:flex-col desktop:items-end desktop:gap-2 desktop:pt-3 max-md:col-start-2 max-md:row-start-1 max-md:flex-col max-md:items-end max-md:gap-2 max-md:pt-2">
         <span className="whitespace-nowrap rounded-[3px] bg-[#4e2fd2] p-2 text-base tracking-[-0.8px] text-white desktop:px-2 desktop:py-1.25 desktop:text-xs desktop:tracking-[-0.6px] max-md:px-2 max-md:py-1.25 max-md:text-xs max-md:tracking-[-0.6px]">
           as low as $19.19/mo
         </span>
         <div className="flex items-baseline gap-2 whitespace-nowrap md:max-desktop:ml-auto">
-          <s className="font-gilroy-regular text-[22px] text-[#6f7882] desktop:text-lg max-md:text-lg">
+          <s className="font-gilroy-medium text-[22px] text-[#6f7882] desktop:text-lg max-md:text-lg">
             {formatPrice(compareAtTotal)}
           </s>
           <strong className="font-gilroy-bold text-[28px] text-[#4e2fd2] desktop:text-2xl max-md:text-2xl">
@@ -76,7 +76,12 @@ const SummaryFooter = () => {
       <Button variant="checkout" type="button" onClick={handleCheckout}>
         Checkout
       </Button>
-      <Button variant="text" type="button" onClick={handleSave}>
+      <Button
+        variant="text"
+        type="button"
+        className="max-md:text-xs desktop:text-sm"
+        onClick={handleSave}
+      >
         Save my system for later
       </Button>
     </aside>

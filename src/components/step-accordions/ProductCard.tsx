@@ -35,7 +35,7 @@ const ProductCard = ({ camera, cameraIndex, isLast = false }: ProductCardProps) 
   return (
     <article
       className={cn(
-        'flex min-h-82.5 min-w-0 flex-col gap-px overflow-hidden rounded-[10px] border-2 bg-white p-2.75 desktop:grid desktop:min-h-0 desktop:grid-cols-[101px_minmax(0,1fr)] desktop:grid-rows-[1fr_auto] desktop:gap-x-[1px] desktop:gap-y-2',
+        'flex min-w-0 flex-col gap-px overflow-hidden rounded-[10px] border-2 bg-white p-2.75 desktop:grid desktop:grid-cols-[101px_minmax(0,1fr)] desktop:grid-rows-[1fr_auto] desktop:gap-x-px desktop:gap-y-2',
         isSelected ? 'border-[rgba(78,47,210,0.7)]' : 'border-transparent',
         isLast && 'desktop:col-span-full desktop:mx-auto desktop:w-[calc((100%-15px)/2)]'
       )}
@@ -47,17 +47,17 @@ const ProductCard = ({ camera, cameraIndex, isLast = false }: ProductCardProps) 
           alt={name}
         />
         {save && (
-          <span className="absolute left-0 top-0 rounded-[10px] bg-[#4e2fd2] px-1.5 py-0.5 text-[11px] font-semibold leading-normal text-white">
+          <span className="absolute left-0 top-0 rounded-[10px] bg-[#4e2fd2] px-1.5 py-0.5 text-[12px] font-semibold leading-normal text-white">
             {save}
           </span>
         )}
       </div>
-      <div className="flex flex-1 flex-col gap-2 desktop:col-start-2">
-        <h3 className="font-gilroy-semibold text-base leading-[1.05] tracking-[0.3px] text-[#1f1f1f] desktop:leading-none desktop:tracking-[0.6px]">
+      <div className="desktop:ml-4 flex flex-1 flex-col gap-2 desktop:col-start-2">
+        <h3 className="font-gilroy-semibold text-[18px] leading-[1.05] tracking-[0.3px] text-[#1f1f1f] desktop:leading-none desktop:tracking-[0.6px] desktop:text-base max-md:text-[16px]">
           {name}
         </h3>
         {description && (
-          <p className="font-gilroy-medium text-xs leading-[1.3] tracking-[0.3px] text-[rgba(31,31,31,0.75)] desktop:tracking-[0.6px]">
+          <p className="font-gilroy-medium text-sm leading-[1.3] tracking-[0.3px] text-[rgba(31,31,31,0.75)] desktop:tracking-[0.6px] desktop:text-xs max-md:text-xs">
             {description}
             <a className="ml-1 text-[#0000ee] underline" href="#summary">
               Learn More
@@ -80,8 +80,8 @@ const ProductCard = ({ camera, cameraIndex, isLast = false }: ProductCardProps) 
                 onClick={() => selectVariant(cameraIndex, variant.label)}
               >
                 <Image
-                  className="h-5.5 w-5.5 object-contain"
-                  src={`/assets/images/${image}`}
+                  className="h-6 w-6 object-contain p-0.5"
+                  src={`/assets/images/${variant.image}`}
                   alt=""
                 />
                 {variant.label}
@@ -92,7 +92,7 @@ const ProductCard = ({ camera, cameraIndex, isLast = false }: ProductCardProps) 
       </div>
 
       {/* Quantity and Price */}
-      <div className="flex items-center justify-between gap-1.25 desktop:col-start-2">
+      <div className="pt-4 desktop:ml-4 desktop:pt-0 flex items-center justify-between gap-1.25 desktop:col-start-2">
         <QuantityControl
           value={activeQuantity}
           onChange={(nextQuantity) => updateCameraQuantity(cameraIndex, nextQuantity)}

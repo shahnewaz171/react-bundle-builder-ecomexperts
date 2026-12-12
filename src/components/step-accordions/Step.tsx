@@ -25,7 +25,7 @@ const Step = ({ step }: StepProps) => {
         isExpanded ? 'rounded-[10px] bg-[#edf4ff]' : 'bg-white'
       )}
     >
-      <p className="px-3.75 pt-2.5 text-xs leading-none tracking-[1.6px] text-[#484848] uppercase desktop:text-[10px] max-md:text-[10px]">
+      <p className="px-3.75 pt-2.5 text-xs leading-none tracking-[1.6px] text-[#484848] uppercase desktop:text-[12px] max-md:text-[10px]">
         Step {number} of 4
       </p>
 
